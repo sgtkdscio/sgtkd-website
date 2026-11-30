@@ -388,3 +388,54 @@ footer{padding:50px 5vw 25px;border-top:1px solid var(--line);background:#07090c
   .partners-empty{padding:42px 22px}
   .partners-cta{padding:75px 6vw}
 }
+
+/* Partners page cards */
+.partners-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,360px));
+  justify-content:center;
+  gap:24px;
+  margin-top:48px;
+}
+.partner-card{
+  padding:28px;
+  border:1px solid var(--line);
+  background:linear-gradient(145deg,rgba(53,185,241,.08),rgba(16,21,27,.8) 55%);
+  text-align:center;
+}
+.partner-image-link{
+  display:flex;
+  min-height:190px;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+  background:#fff;
+}
+.partner-image-link img{
+  display:block;
+  max-width:100%;
+  max-height:190px;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+}
+.partner-card h3{
+  margin:24px 0 10px;
+  font-family:var(--font-display);
+  font-size:25px;
+  letter-spacing:.3px;
+}
+.partner-card p{color:#98a1ab;font-size:12px;line-height:1.8}
+.partner-website-link{
+  display:inline-block;
+  margin-top:18px;
+  color:var(--blue);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+.partner-website-link span{margin-left:5px}
+@media(max-width:560px){
+  .partners-grid{grid-template-columns:1fr}
+  .partner-card{padding:20px}
+}
